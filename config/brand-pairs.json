@@ -1,0 +1,236 @@
+{
+  "brandPairs": [
+    {
+      "id": "coke-pepsi",
+      "brandA": "Coca-Cola",
+      "brandB": "Pepsi",
+      "category": "Cola",
+      "itemA": "Coke can",
+      "itemB": "Pepsi can",
+      "stockQuery": "soda can cold beverage"
+    },
+    {
+      "id": "mcdonalds-burgerking",
+      "brandA": "McDonald's",
+      "brandB": "Burger King",
+      "category": "Burgers",
+      "itemA": "french fries",
+      "itemB": "whopper burger",
+      "stockQuery": "fast food burger fries"
+    },
+    {
+      "id": "kfc-popeyes",
+      "brandA": "KFC",
+      "brandB": "Popeyes",
+      "category": "Fried Chicken",
+      "itemA": "crispy chicken",
+      "itemB": "spicy chicken sandwich",
+      "stockQuery": "crispy fried chicken wings"
+    },
+    {
+      "id": "starbucks-dunkin",
+      "brandA": "Starbucks",
+      "brandB": "Dunkin'",
+      "category": "Coffee",
+      "itemA": "iced macchiato",
+      "itemB": "large black coffee",
+      "stockQuery": "iced coffee plastic cup"
+    },
+    {
+      "id": "pizzahut-dominos",
+      "brandA": "Pizza Hut",
+      "brandB": "Domino's",
+      "category": "Pizza",
+      "itemA": "pan pizza",
+      "itemB": "thin crust pizza",
+      "stockQuery": "pepperoni pizza slice"
+    },
+    {
+      "id": "redbull-monster",
+      "brandA": "Red Bull",
+      "brandB": "Monster Energy",
+      "category": "Energy Drinks",
+      "itemA": "slim silver energy can",
+      "itemB": "tall black energy can",
+      "stockQuery": "energy drink aluminum can"
+    },
+    {
+      "id": "lays-pringles",
+      "brandA": "Lay's",
+      "brandB": "Pringles",
+      "category": "Potato Chips",
+      "itemA": "bag of chips",
+      "itemB": "can of stacked chips",
+      "stockQuery": "potato chips bowl snack"
+    },
+    {
+      "id": "subway-jersey-mikes",
+      "brandA": "Subway",
+      "brandB": "Jersey Mike's",
+      "category": "Sub Sandwiches",
+      "itemA": "footlong sub",
+      "itemB": "giant sub sandwich",
+      "stockQuery": "submarine sandwich fresh"
+    },
+    {
+      "id": "kitkat-twix",
+      "brandA": "KitKat",
+      "brandB": "Twix",
+      "category": "Chocolate Bars",
+      "itemA": "chocolate wafer fingers",
+      "itemB": "caramel biscuit bars",
+      "stockQuery": "chocolate bar sweet candy"
+    },
+    {
+      "id": "gatorade-powerade",
+      "brandA": "Gatorade",
+      "brandB": "Powerade",
+      "category": "Sports Drinks",
+      "itemA": "blue sports drink",
+      "itemB": "red sports drink",
+      "stockQuery": "sports drink workout bottle"
+    },
+    {
+      "id": "snickers-milkyway",
+      "brandA": "Snickers",
+      "brandB": "Milky Way",
+      "category": "Chocolate Bars",
+      "itemA": "peanut nougat bar",
+      "itemB": "soft caramel bar",
+      "stockQuery": "chocolate candy bar sweet"
+    },
+    {
+      "id": "oreo-chipsahoy",
+      "brandA": "Oreo",
+      "brandB": "Chips Ahoy!",
+      "category": "Cookies",
+      "itemA": "cream sandwich cookies",
+      "itemB": "chocolate chip cookies",
+      "stockQuery": "chocolate cookies milk"
+    },
+    {
+      "id": "sprite-7up",
+      "brandA": "Sprite",
+      "brandB": "7UP",
+      "category": "Lemon-Lime Soda",
+      "itemA": "green can soda",
+      "itemB": "lemon lime soda glass",
+      "stockQuery": "lime soda ice glass"
+    },
+    {
+      "id": "doritos-cheetos",
+      "brandA": "Doritos",
+      "brandB": "Cheetos",
+      "category": "Tortilla & Corn Snacks",
+      "itemA": "nacho cheese triangles",
+      "itemB": "crunchy orange cheese puffs",
+      "stockQuery": "cheese chips snack party"
+    },
+    {
+      "id": "chipotle-qdoba",
+      "brandA": "Chipotle",
+      "brandB": "Qdoba",
+      "category": "Burrito Bowls",
+      "itemA": "burrito bowl with guac",
+      "itemB": "loaded queso burrito",
+      "stockQuery": "burrito bowl mexican rice"
+    },
+    {
+      "id": "wendys-mcdonalds",
+      "brandA": "Wendy's",
+      "brandB": "McDonald's",
+      "category": "Fast Food Burgers",
+      "itemA": "square beef patty",
+      "itemB": "golden burger meal",
+      "stockQuery": "fast food cheeseburger"
+    },
+    {
+      "id": "drpepper-rootbeer",
+      "brandA": "Dr Pepper",
+      "brandB": "Root Beer",
+      "category": "Specialty Sodas",
+      "itemA": "spiced dark soda",
+      "itemB": "frothy draft soda",
+      "stockQuery": "soda glass ice beverage"
+    },
+    {
+      "id": "nutella-peanutbutter",
+      "brandA": "Nutella",
+      "brandB": "Peanut Butter",
+      "category": "Breakfast Spreads",
+      "itemA": "hazelnut cocoa spread",
+      "itemB": "creamy roasted peanut spread",
+      "stockQuery": "toast bread spread jar"
+    },
+    {
+      "id": "benandjerrys-haagendazs",
+      "brandA": "Ben & Jerry's",
+      "brandB": "Häagen-Dazs",
+      "category": "Ice Cream",
+      "itemA": "chunk-filled ice cream pint",
+      "itemB": "rich creamy vanilla pint",
+      "stockQuery": "ice cream scoop bowl"
+    },
+    {
+      "id": "taccobell-del-taco",
+      "brandA": "Taco Bell",
+      "brandB": "Del Taco",
+      "category": "Tacos",
+      "itemA": "crunchy beef taco",
+      "itemB": "stuffed grilled taco",
+      "stockQuery": "crispy taco shell meal"
+    },
+    {
+      "id": "innout-fiveguys",
+      "brandA": "In-N-Out",
+      "brandB": "Five Guys",
+      "category": "Craft Burgers",
+      "itemA": "double-double style burger",
+      "itemB": "brown bag giant fries",
+      "stockQuery": "double cheeseburger greasy"
+    }
+  ],
+  "jokeFormats": [
+    {
+      "id": "nobody-brand",
+      "pattern": "Nobody: / [Brand]: 'Let me introduce a cup size nobody asked for.'"
+    },
+    {
+      "id": "head-to-head",
+      "pattern": "[BrandA] fans vs [BrandB] fans arguing online / Normal humans drinking whatever is in the fridge."
+    },
+    {
+      "id": "ants-know",
+      "pattern": "Dropped a drop of [BrandA] and [BrandB] on the ground / The ants took a team meeting first."
+    },
+    {
+      "id": "price-size",
+      "pattern": "Paying $7 for ice and syrup at [BrandA] / Getting 2 gallons of coffee at [BrandB] for $2."
+    },
+    {
+      "id": "ordering-struggle",
+      "pattern": "Ordering at [BrandA]: speaks 4 Italian words / Ordering at [BrandB]: 'Just give me a medium regular.'"
+    },
+    {
+      "id": "the-compromise",
+      "pattern": "'We don't have [BrandA], is [BrandB] okay?' / The deepest identity crisis of my afternoon."
+    },
+    {
+      "id": "fry-theft",
+      "pattern": "'I'm not hungry' at [BrandA] / 30 seconds later half the carton is gone."
+    },
+    {
+      "id": "drive-thru-receipt",
+      "pattern": "Went to [BrandA] for a $1 cone / Somehow spent $32.40 at the window."
+    },
+    {
+      "id": "secret-recipe",
+      "pattern": "[BrandA] protecting their 11 secret herbs / [BrandB] just throwing extra cayenne on everything."
+    },
+    {
+      "id": "can-satisfaction",
+      "pattern": "That crisp *crack* of opening an ice cold [BrandA] / Hearing someone open a [BrandB] across the room."
+    }
+  ]
+}
+

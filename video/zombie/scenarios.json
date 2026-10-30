@@ -1,0 +1,24 @@
+[
+  {
+    "id": "cabin-door",
+    "title": "The Cabin Scratching",
+    "hook": "You wake up. The door is scratching. Your phone is at four percent. What do you do?",
+    "narration": "You wake up. The door is scratching. Your phone is at four percent. What do you do? Footsteps circle the perimeter. The wood begins to splinter. You have three choices. Choice A: Barricade the door with the heavy stove. Choice B: Climb into the dark attic crawlspace. Choice C: Send one SOS text and shut down your phone. Three. Two. One. If you picked A, the door holds, but traps you inside. If you picked B, the attic has a hidden roof escape. If you picked C, you save battery and signal rescue at dawn. Which one do you pick?",
+    "choices": [
+      { "id": "A", "label": "Barricade door with heavy stove", "consequence": "Door holds, but traps you inside." },
+      { "id": "B", "label": "Climb into the attic crawlspace", "consequence": "Attic has a hidden roof escape." },
+      { "id": "C", "label": "Send one SOS text and shut phone off", "consequence": "Saves battery to guide rescue at dawn." }
+    ]
+  },
+  {
+    "id": "subway-tunnel",
+    "title": "The Tunnel Stop",
+    "hook": "The subway screeches to a dead halt. The lights flicker out. You hear movement outside.",
+    "narration": "The subway screeches to a dead halt. The lights flicker out. You hear movement outside on the tracks. You have three choices. Choice A: Stay locked inside the train carriage. Choice B: Pry open the doors and sprint down the tracks. Choice C: Climb the emergency ventilation ladder. Three. Two. One. If you picked A, the doors hold, but air runs thin. If you picked B, total darkness causes trip hazards. If you picked C, the vent brings you safely up to street level. Which path do you trust?",
+    "choices": [
+      { "id": "A", "label": "Stay locked inside the carriage", "consequence": "Safe for an hour, but oxygen depletes." },
+      { "id": "B", "label": "Sprint down the dark tracks", "consequence": "High trip hazards in complete darkness." },
+      { "id": "C", "label": "Climb emergency ventilation ladder", "consequence": "Direct ladder access to street level." }
+    ]
+  }
+]

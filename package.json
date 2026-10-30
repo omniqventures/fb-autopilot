@@ -1,0 +1,40 @@
+{
+  "name": "fb-autopilot",
+  "version": "1.0.0",
+  "description": "Professional, zero-cost content factory for Facebook Pages and on-demand video",
+  "main": "src/content/generate.js",
+  "type": "module",
+  "scripts": {
+    "gen": "node src/content/generate.js",
+    "gallery": "node src/gallery/server.js",
+    "zombie": "node video/zombie/generate.js",
+    "polish": "node video/polish/polish.js",
+    "schedule": "node src/post/scheduler.js",
+    "review": "node src/qa/contact-sheet.js",
+    "remotion:preview": "remotion preview src/render/remotion/Root.jsx",
+    "remotion:render": "remotion render src/render/remotion/Root.jsx"
+  },
+  "keywords": [
+    "facebook",
+    "remotion",
+    "hyperframes",
+    "edge-tts",
+    "whisper",
+    "content-factory"
+  ],
+  "author": "Tushar",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "^4.0.230",
+    "@remotion/renderer": "^4.0.230",
+    "archiver": "^7.0.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "hyperframes": "^0.8.216",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.230",
+    "sharp": "^0.33.5"
+  }
+}
+

@@ -1,0 +1,27 @@
+{
+  "handle": "@ApexDaily",
+  "visualMode": "code",
+  "postingEnabled": false,
+  "useGeminiImages": false,
+  "useGeminiText": false,
+  "defaultCount": 12,
+  "canvasWidth": 1080,
+  "canvasHeight": 1350,
+  "safeMarginPx": 80,
+  "minContrastRatio": 4.5,
+  "maxLines": 3,
+  "imageSourcePriority": [
+    "code",
+    "stock",
+    "generated",
+    "gemini"
+  ],
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "voice": "en-US-ChristopherNeural",
+    "targetLoudnessLufs": -16,
+    "maxSilenceSeconds": 0.3
+  }
+}

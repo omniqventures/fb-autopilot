@@ -1,0 +1,562 @@
+[
+  {
+    "id": "2026-10-29-quote-001",
+    "style": "quote",
+    "text": "What hurts today becomes your armor tomorrow.",
+    "textHash": "c747caca2e0ea993",
+    "createdAt": "2026-10-29T19:07:01.108Z"
+  },
+  {
+    "id": "2026-10-29-fact-002",
+    "style": "fact",
+    "text": "Honey found in ancient Egyptian tombs from 3,000 years ago is still perfectly edible.",
+    "topic": "honey bee honeycomb",
+    "textHash": "641cdb2ba98ffba6",
+    "createdAt": "2026-10-29T19:07:01.418Z"
+  },
+  {
+    "id": "2026-10-29-brand-003",
+    "style": "brand",
+    "text": "Coca-Cola and Pepsi fighting for world dominance while we just want lunch in peace.",
+    "pairId": "coke-pepsi",
+    "topic": "Cola",
+    "textHash": "516be28512d75c77",
+    "createdAt": "2026-10-29T19:07:01.802Z"
+  },
+  {
+    "id": "2026-10-29-quote-005",
+    "style": "quote",
+    "text": "You do not rise to your goals; you fall to your habits.",
+    "textHash": "61bb76229181457d",
+    "createdAt": "2026-10-29T19:07:02.783Z"
+  },
+  {
+    "id": "2026-10-29-fact-006",
+    "style": "fact",
+    "text": "Honey found in ancient Egyptian tombs from 3,000 years ago is still perfectly edible.",
+    "topic": "honey bee honeycomb",
+    "textHash": "641cdb2ba98ffba6",
+    "createdAt": "2026-10-29T19:07:03.438Z"
+  },
+  {
+    "id": "2026-10-29-brand-007",
+    "style": "brand",
+    "text": "McDonald's and Burger King fighting for world dominance while we just want lunch in peace.",
+    "pairId": "mcdonalds-burgerking",
+    "topic": "Burgers",
+    "textHash": "c6513f90de743dd7",
+    "createdAt": "2026-10-29T19:07:03.914Z"
+  },
+  {
+    "id": "2026-10-29-quote-009",
+    "style": "quote",
+    "text": "Your direction matters significantly more than your current speed.",
+    "textHash": "8648ec2239bee162",
+    "createdAt": "2026-10-29T19:07:05.043Z"
+  },
+  {
+    "id": "2026-10-29-fact-010",
+    "style": "fact",
+    "text": "Honey found in ancient Egyptian tombs from 3,000 years ago is still perfectly edible.",
+    "topic": "honey bee honeycomb",
+    "textHash": "641cdb2ba98ffba6",
+    "createdAt": "2026-10-29T19:07:05.541Z"
+  },
+  {
+    "id": "2026-10-29-brand-011",
+    "style": "brand",
+    "text": "KFC and Popeyes fighting for world dominance while we just want lunch in peace.",
+    "pairId": "kfc-popeyes",
+    "topic": "Fried Chicken",
+    "textHash": "43e32f843812e44b",
+    "createdAt": "2026-10-29T19:07:06.208Z"
+  },
+  {
+    "id": "2026-10-29-quote-001",
+    "style": "quote",
+    "text": "Energy flows where attention goes. Guard your time.",
+    "textHash": "49f786ccfd60cd12",
+    "createdAt": "2026-10-29T19:07:51.386Z"
+  },
+  {
+    "id": "2026-10-29-fact-002",
+    "style": "fact",
+    "text": "Honey found in ancient Egyptian tombs from 3,000 years ago is still perfectly edible.",
+    "topic": "honey bee honeycomb",
+    "textHash": "641cdb2ba98ffba6",
+    "createdAt": "2026-10-29T19:07:51.596Z"
+  },
+  {
+    "id": "2026-10-29-brand-003",
+    "style": "brand",
+    "text": "Starbucks and Dunkin' fighting for world dominance while we just want lunch in peace.",
+    "pairId": "starbucks-dunkin",
+    "topic": "Coffee",
+    "textHash": "9bd685feb97abcf7",
+    "createdAt": "2026-10-29T19:07:51.932Z"
+  },
+  {
+    "id": "2026-10-29-meme-004",
+    "style": "meme",
+    "text": "My brain at 3:00 AM wondering if penguins have knees.",
+    "topic": "nocturnal thoughts",
+    "textHash": "3584c223a85bed60",
+    "createdAt": "2026-10-29T19:07:52.115Z"
+  },
+  {
+    "id": "2026-10-29-quote-005",
+    "style": "quote",
+    "text": "Do not fear solitary walking. Eagles never fly in flocks.",
+    "textHash": "6a47500a76ac9d7e",
+    "createdAt": "2026-10-29T19:07:52.337Z"
+  },
+  {
+    "id": "2026-10-29-fact-006",
+    "style": "fact",
+    "text": "Honey found in ancient Egyptian tombs from 3,000 years ago is still perfectly edible.",
+    "topic": "honey bee honeycomb",
+    "textHash": "641cdb2ba98ffba6",
+    "createdAt": "2026-10-29T19:07:52.568Z"
+  },
+  {
+    "id": "2026-10-29-brand-007",
+    "style": "brand",
+    "text": "Pizza Hut and Domino's fighting for world dominance while we just want lunch in peace.",
+    "pairId": "pizzahut-dominos",
+    "topic": "Pizza",
+    "textHash": "ca82fc886d3fabe2",
+    "createdAt": "2026-10-29T19:07:52.932Z"
+  },
+  {
+    "id": "2026-10-29-meme-008",
+    "style": "meme",
+    "text": "Me pretending to listen while preparing what I'm going to say next.",
+    "topic": "social battery low",
+    "textHash": "267cf3fd9e16f621",
+    "createdAt": "2026-10-29T19:07:53.154Z"
+  },
+  {
+    "id": "2026-10-29-quote-009",
+    "style": "quote",
+    "text": "Your direction matters significantly more than your current speed.",
+    "textHash": "8648ec2239bee162",
+    "createdAt": "2026-10-29T19:07:53.439Z"
+  },
+  {
+    "id": "2026-10-29-fact-010",
+    "style": "fact",
+    "text": "Honey found in ancient Egyptian tombs from 3,000 years ago is still perfectly edible.",
+    "topic": "honey bee honeycomb",
+    "textHash": "641cdb2ba98ffba6",
+    "createdAt": "2026-10-29T19:07:53.667Z"
+  },
+  {
+    "id": "2026-10-29-brand-011",
+    "style": "brand",
+    "text": "Red Bull and Monster Energy fighting for world dominance while we just want lunch in peace.",
+    "pairId": "redbull-monster",
+    "topic": "Energy Drinks",
+    "textHash": "1fe95b3dd41baad0",
+    "createdAt": "2026-10-29T19:07:54.042Z"
+  },
+  {
+    "id": "2026-10-29-meme-012",
+    "style": "meme",
+    "text": "When the email starts with 'Per my previous email' and war begins.",
+    "topic": "corporate passive-aggression",
+    "textHash": "10794f3ae0a95a2f",
+    "createdAt": "2026-10-29T19:07:54.256Z"
+  },
+  {
+    "id": "2026-10-30-quote-001",
+    "style": "quote",
+    "text": "He who fears being alone will always be surrounded by noise.",
+    "visualHash": "00003c7e7cfe7e00",
+    "textHash": "827a297f31543ca0",
+    "createdAt": "2026-10-30T14:13:18.890Z"
+  },
+  {
+    "id": "2026-10-30-fact-002",
+    "style": "fact",
+    "text": "Honey found in ancient Egyptian tombs from 3,000 years ago is still perfectly edible.",
+    "topic": "honey bee honeycomb",
+    "visualHash": "00183c3c007e3c00",
+    "textHash": "641cdb2ba98ffba6",
+    "createdAt": "2026-10-30T14:13:19.254Z"
+  },
+  {
+    "id": "2026-10-30-brand-003",
+    "style": "brand",
+    "text": "Lay's and Pringles fighting for world dominance while we just want lunch in peace.",
+    "pairId": "lays-pringles",
+    "topic": "Potato Chips",
+    "visualHash": "1800666666003c00",
+    "textHash": "0aa5962cbaf7aee8",
+    "createdAt": "2026-10-30T14:13:19.545Z"
+  },
+  {
+    "id": "2026-10-30-quote-005",
+    "style": "quote",
+    "text": "Discipline will carry you when motivation leaves.",
+    "visualHash": "00003c7e383c3c18",
+    "textHash": "4ac9df13a6221fa4",
+    "createdAt": "2026-10-30T14:13:21.085Z"
+  },
+  {
+    "id": "2026-10-30-quote-001",
+    "style": "quote",
+    "text": "Focus is saying no to a hundred good things.",
+    "visualHash": "050707072b17170f",
+    "textHash": "88bace16bd61c051",
+    "createdAt": "2026-10-30T14:19:31.966Z"
+  },
+  {
+    "id": "2026-10-30-fact-002",
+    "style": "fact",
+    "text": "Octopuses have three hearts and blue copper-based blood.",
+    "topic": "octopus underwater ocean",
+    "visualHash": "4c0e8e8ed4331769",
+    "textHash": "8f0593ea4b2c4e33",
+    "createdAt": "2026-10-30T14:19:32.488Z"
+  },
+  {
+    "id": "2026-10-30-brand-003",
+    "style": "brand",
+    "text": "Subway and Jersey Mike's fighting for world dominance while we just want lunch in peace.",
+    "pairId": "subway-jersey-mikes",
+    "topic": "Sub Sandwiches",
+    "visualHash": "2b2b3333334d1715",
+    "textHash": "c4f0e4410a810a1e",
+    "createdAt": "2026-10-30T14:19:32.871Z"
+  },
+  {
+    "id": "2026-10-30-meme-004",
+    "style": "meme",
+    "text": "That feeling when you cancel plans and your bed welcomes you back.",
+    "topic": "introvert peace",
+    "visualHash": "4545314d0f0f6955",
+    "textHash": "b5d305f82633f82b",
+    "createdAt": "2026-10-30T14:19:33.288Z"
+  },
+  {
+    "id": "2026-10-30-quote-005",
+    "style": "quote",
+    "text": "You cannot build a reputation on what you are going to do.",
+    "visualHash": "1633371f1f37170f",
+    "textHash": "451d49fb15734bc8",
+    "createdAt": "2026-10-30T14:19:35.562Z"
+  },
+  {
+    "id": "2026-10-30-fact-006",
+    "style": "fact",
+    "text": "A bolt of lightning is five times hotter than the surface of the Sun.",
+    "topic": "lightning thunderstorm night",
+    "visualHash": "0c4e0e0ec8330f49",
+    "textHash": "a319f59ac6fd68a2",
+    "createdAt": "2026-10-30T14:19:39.516Z"
+  },
+  {
+    "id": "2026-10-30-brand-007",
+    "style": "brand",
+    "text": "Coca-Cola and Pepsi fighting for world dominance while we just want lunch in peace.",
+    "pairId": "kitkat-twix",
+    "topic": "Chocolate Bars",
+    "visualHash": "2b2b3333334d0f0d",
+    "textHash": "516be28512d75c77",
+    "createdAt": "2026-10-30T14:19:40.894Z"
+  },
+  {
+    "id": "2026-10-30-meme-008",
+    "style": "meme",
+    "text": "Telling myself I'll only watch one episode of the documentary.",
+    "topic": "binge watching",
+    "visualHash": "4545714d170f6955",
+    "textHash": "f0b8aa9c4d5051a1",
+    "createdAt": "2026-10-30T14:19:44.399Z"
+  },
+  {
+    "id": "2026-10-30-quote-009",
+    "style": "quote",
+    "text": "The obstacle is not in the path. The obstacle is the path.",
+    "visualHash": "0b07170b2b17070f",
+    "textHash": "ebf218a3a6fa39ce",
+    "createdAt": "2026-10-30T14:19:49.213Z"
+  },
+  {
+    "id": "2026-10-30-quote-001",
+    "style": "quote",
+    "text": "Silence is the loudest form of respect for your own peace.",
+    "visualHash": "0305072b2b17170f",
+    "textHash": "e6cd46489d8f418a",
+    "createdAt": "2026-10-30T14:22:56.017Z"
+  },
+  {
+    "id": "2026-10-30-fact-002",
+    "style": "fact",
+    "text": "Mantises have a single ear located in the center of their chest.",
+    "topic": "praying mantis insect green",
+    "visualHash": "4c4e0606cc330f69",
+    "textHash": "62f3c7651170fe5d",
+    "createdAt": "2026-10-30T14:22:56.646Z"
+  },
+  {
+    "id": "2026-10-30-brand-003",
+    "style": "brand",
+    "text": "Coca-Cola and Pepsi fighting for world dominance while we just want lunch in peace.",
+    "pairId": "gatorade-powerade",
+    "topic": "Sports Drinks",
+    "visualHash": "2baa323332cc0e0d",
+    "textHash": "516be28512d75c77",
+    "createdAt": "2026-10-30T14:22:58.035Z"
+  },
+  {
+    "id": "2026-10-30-meme-004",
+    "style": "meme",
+    "text": "When someone says 'let's circle back on Monday' at 4:58 PM Friday.",
+    "topic": "work relief",
+    "visualHash": "4545794f170f6951",
+    "textHash": "f2aaf2f68e530093",
+    "createdAt": "2026-10-30T14:22:58.843Z"
+  },
+  {
+    "id": "2026-10-30-quote-005",
+    "style": "quote",
+    "text": "The mountain does not care about your excuses.",
+    "visualHash": "0705070f0f0f0f0f",
+    "textHash": "c76a5b558e537009",
+    "createdAt": "2026-10-30T14:23:01.790Z"
+  },
+  {
+    "id": "2026-10-30-fact-006",
+    "style": "fact",
+    "text": "Koala fingerprints are virtually indistinguishable from human fingerprints.",
+    "topic": "koala eucalyptus tree",
+    "visualHash": "4c4e0706c4330725",
+    "textHash": "f5acddc2a9a137a9",
+    "createdAt": "2026-10-30T14:23:02.894Z"
+  },
+  {
+    "id": "2026-10-30-quote-009",
+    "style": "quote",
+    "text": "Mastery demands the patience to look ordinary for years.",
+    "visualHash": "0744070f55170f0f",
+    "textHash": "62a46e5ab9fbbd27",
+    "createdAt": "2026-10-30T14:23:10.417Z"
+  },
+  {
+    "id": "2026-10-30-fact-010",
+    "style": "fact",
+    "text": "Venus is the only planet in our solar system that spins clockwise.",
+    "topic": "venus planet astronomy space",
+    "visualHash": "4c8c0e0ec8330f4d",
+    "textHash": "7e85e1ff17b26465",
+    "createdAt": "2026-10-30T14:23:11.028Z"
+  },
+  {
+    "id": "2026-10-30-quote-001",
+    "style": "quote",
+    "text": "Do not announce the work. Let the finished structure stand.",
+    "visualHash": "0d4d132b2b170f0f",
+    "textHash": "50ccab6b7a0001fe",
+    "createdAt": "2026-10-30T14:26:28.115Z"
+  },
+  {
+    "id": "2026-10-30-fact-002",
+    "style": "fact",
+    "text": "Bananas are curved because they grow against gravity towards the sun.",
+    "topic": "banana tree tropical plant",
+    "visualHash": "4c8c8d9dc8331f4d",
+    "textHash": "e17ca1ea2800d7bd",
+    "createdAt": "2026-10-30T14:26:29.397Z"
+  },
+  {
+    "id": "2026-10-30-brand-003",
+    "style": "brand",
+    "text": "Coca-Cola and Pepsi fighting for world dominance while we just want lunch in peace.",
+    "pairId": "snickers-milkyway",
+    "topic": "Chocolate Bars",
+    "visualHash": "2baa323333cc0e0d",
+    "textHash": "516be28512d75c77",
+    "createdAt": "2026-10-30T14:26:30.722Z"
+  },
+  {
+    "id": "2026-10-30-meme-004",
+    "style": "meme",
+    "text": "Looking at a problem for 2 hours only to realize you forgot one semi-colon.",
+    "topic": "developer life",
+    "visualHash": "4545690f0f0f6951",
+    "textHash": "a314ba8f438381f2",
+    "createdAt": "2026-10-30T14:26:31.657Z"
+  },
+  {
+    "id": "2026-10-30-quote-005",
+    "style": "quote",
+    "text": "A disciplined man can never be conquered by a chaotic world.",
+    "visualHash": "03451b2b2b17170f",
+    "textHash": "e6a2c71281e11984",
+    "createdAt": "2026-10-30T14:26:36.504Z"
+  },
+  {
+    "id": "2026-10-30-fact-006",
+    "style": "fact",
+    "text": "Wombat feces are cube-shaped, preventing them from rolling away off rocks.",
+    "topic": "wombat wildlife australia",
+    "visualHash": "4c0e8e8e942b0f4d",
+    "textHash": "f5ea2e83137c9c4a",
+    "createdAt": "2026-10-30T14:26:37.695Z"
+  },
+  {
+    "id": "2026-10-30-brand-007",
+    "style": "brand",
+    "text": "Coca-Cola and Pepsi fighting for world dominance while we just want lunch in peace.",
+    "pairId": "oreo-chipsahoy",
+    "topic": "Cookies",
+    "visualHash": "2b2bb233324d0f0d",
+    "textHash": "516be28512d75c77",
+    "createdAt": "2026-10-30T14:26:38.383Z"
+  },
+  {
+    "id": "2026-10-30-meme-008",
+    "style": "meme",
+    "text": "Me opening my fridge for the 14th time expecting new food to spawn.",
+    "topic": "hunger dilemma",
+    "visualHash": "4545794d070f6951",
+    "textHash": "1a0beec235a64bc1",
+    "createdAt": "2026-10-30T14:26:39.236Z"
+  },
+  {
+    "id": "2026-10-30-quote-009",
+    "style": "quote",
+    "text": "Stay quiet. Move precisely. Let results make the statement.",
+    "visualHash": "0601170d55170f0f",
+    "textHash": "4964663a61059625",
+    "createdAt": "2026-10-30T14:26:47.421Z"
+  },
+  {
+    "id": "2026-10-30-fact-010",
+    "style": "fact",
+    "text": "A cloud of average cumulus size weighs approximately 1.1 million pounds.",
+    "topic": "cumulus clouds blue sky",
+    "visualHash": "4c8d9e96c8330f4d",
+    "textHash": "20aa3e858915b29c",
+    "createdAt": "2026-10-30T14:26:49.389Z"
+  },
+  {
+    "id": "2026-10-30-brand-011",
+    "style": "brand",
+    "text": "Coca-Cola and Pepsi fighting for world dominance while we just want lunch in peace.",
+    "pairId": "sprite-7up",
+    "topic": "Lemon-Lime Soda",
+    "visualHash": "2baa3333b2cc0e0d",
+    "textHash": "516be28512d75c77",
+    "createdAt": "2026-10-30T14:26:50.740Z"
+  },
+  {
+    "id": "2026-10-30-quote-001",
+    "style": "quote",
+    "text": "Stop waiting for ideal conditions. Build through the storm.",
+    "visualHash": "0309070b2b17170f",
+    "textHash": "0ce38c1eeec96383",
+    "createdAt": "2026-10-30T14:28:09.214Z"
+  },
+  {
+    "id": "2026-10-30-fact-002",
+    "style": "fact",
+    "text": "Sea otters hold hands while sleeping so they do not drift apart.",
+    "topic": "sea otter kelp ocean",
+    "visualHash": "4c8c0c0ed4330f29",
+    "textHash": "68874349da7fd68b",
+    "createdAt": "2026-10-30T14:28:12.006Z"
+  },
+  {
+    "id": "2026-10-30-brand-003",
+    "style": "brand",
+    "text": "Coca-Cola and Pepsi fighting for world dominance while we just want lunch in peace.",
+    "pairId": "doritos-cheetos",
+    "topic": "Tortilla & Corn Snacks",
+    "visualHash": "2b6c333332cc0e0d",
+    "textHash": "516be28512d75c77",
+    "createdAt": "2026-10-30T14:28:13.448Z"
+  },
+  {
+    "id": "2026-10-30-meme-004",
+    "style": "meme",
+    "text": "When the GPS recalculates and sounds personally disappointed in you.",
+    "topic": "navigation pain",
+    "visualHash": "4545794f170f6955",
+    "textHash": "92bc0a53610a87d3",
+    "createdAt": "2026-10-30T14:28:14.234Z"
+  },
+  {
+    "id": "2026-10-30-quote-005",
+    "style": "quote",
+    "text": "Comfort is the polite killer of all human ambition.",
+    "visualHash": "0507070733170f0f",
+    "textHash": "ccb057f0d4867c38",
+    "createdAt": "2026-10-30T14:28:19.043Z"
+  },
+  {
+    "id": "2026-10-30-fact-006",
+    "style": "fact",
+    "text": "Crows can recognize individual human faces and remember them for years.",
+    "topic": "crow raven black bird",
+    "visualHash": "4c0eaa0ec4332f6d",
+    "textHash": "1e8b8767df6ce0c8",
+    "createdAt": "2026-10-30T14:28:20.851Z"
+  },
+  {
+    "id": "2026-10-30-brand-007",
+    "style": "brand",
+    "text": "Coca-Cola and Pepsi fighting for world dominance while we just want lunch in peace.",
+    "pairId": "chipotle-qdoba",
+    "topic": "Burrito Bowls",
+    "visualHash": "2b2b3333334d0f0d",
+    "textHash": "516be28512d75c77",
+    "createdAt": "2026-10-30T14:28:21.674Z"
+  },
+  {
+    "id": "2026-10-30-meme-008",
+    "style": "meme",
+    "text": "Me waiting for the microwave with 3 seconds left like a bomb defuser.",
+    "topic": "midnight snack",
+    "visualHash": "4545794d170f6955",
+    "textHash": "23446c05b08a3557",
+    "createdAt": "2026-10-30T14:28:23.115Z"
+  },
+  {
+    "id": "2026-10-30-quote-009",
+    "style": "quote",
+    "text": "Control your reactions and you control every outcome.",
+    "visualHash": "0d4d132333170f0f",
+    "textHash": "862b958633ee35a3",
+    "createdAt": "2026-10-30T14:28:29.790Z"
+  },
+  {
+    "id": "2026-10-30-fact-010",
+    "style": "fact",
+    "text": "Hummingbirds are the only birds capable of flying backwards and upside down.",
+    "topic": "hummingbird flower nectar",
+    "visualHash": "4c4ab113c4331725",
+    "textHash": "550b8c0ae8e79ad8",
+    "createdAt": "2026-10-30T14:28:31.694Z"
+  },
+  {
+    "id": "2026-10-30-brand-011",
+    "style": "brand",
+    "text": "Coca-Cola and Pepsi fighting for world dominance while we just want lunch in peace.",
+    "pairId": "wendys-mcdonalds",
+    "topic": "Fast Food Burgers",
+    "visualHash": "2b29333333450f0d",
+    "textHash": "516be28512d75c77",
+    "createdAt": "2026-10-30T14:28:32.555Z"
+  },
+  {
+    "id": "2026-10-30-meme-012",
+    "style": "meme",
+    "text": "My bank account watching me buy an iced coffee I cannot afford.",
+    "topic": "budget crisis",
+    "visualHash": "4545394d170f6955",
+    "textHash": "9024995e0f3cb8e3",
+    "createdAt": "2026-10-30T14:28:33.913Z"
+  }
+]
